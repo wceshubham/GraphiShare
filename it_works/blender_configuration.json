@@ -1,0 +1,10 @@
+{
+    "General_Setting":{
+        "res_x":1920, "res_y":1080, "file_format": "PNG", "samples":128
+    },
+    "Engine":[
+        "CYCLES",
+        "BLENDER_EEVEE_NEXT"
+    ]
+        
+}
